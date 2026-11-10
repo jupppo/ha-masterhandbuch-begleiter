@@ -29,6 +29,9 @@ Wird der Begleiter zu lang oder stellt viele Fragen auf einmal: `Halte dich an d
 | Fassung | Datum | Änderungen |
 |---|---|---|
 | 1.2 | Oktober 2026 | erste veröffentlichte Fassung, passend zur 1. Auflage (Home Assistant 2026.10) |
+| 2026.11 | November 2026 | Hinweise zu Home Assistant 2026.11: HACS heißt jetzt Marketplace und ist eingebaut (Kap. 16), neue Entitätsnamen (Kap. 5 bis 7), friendly_name in Templates (Kap. 9, 10), dazu Automationen, Dashboards, ZHA, Matter, Energie, Fehlersuche |
+
+Ab Fassung 2026.11 folgen die Fassungen den Versionen von Home Assistant.
 
 Korrekturen zum Buch seit dem Druck: bisher keine.
 
