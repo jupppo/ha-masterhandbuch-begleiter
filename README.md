@@ -31,6 +31,8 @@ Wird der Begleiter zu lang oder stellt viele Fragen auf einmal: `Halte dich an d
 | 1.2 | Oktober 2026 | erste veröffentlichte Fassung, passend zur 1. Auflage (Home Assistant 2026.10) |
 | 2026.11 | November 2026 | Hinweise zu Home Assistant 2026.11: HACS heißt jetzt Marketplace und ist eingebaut (Kap. 16), neue Entitätsnamen (Kap. 5 bis 7), friendly_name in Templates (Kap. 9, 10), dazu Automationen, Dashboards, ZHA, Matter, Energie, Fehlersuche |
 
+| 2026.12 | Dezember 2026 | Hinweise zu Home Assistant 2026.12: Home Assistant Cloud heißt jetzt Link (Kap. 4, 30), neuer Rollladen-Dialog (Kap. 7), Taster mit Doppelklick und Gedrückthalten (Kap. 8, 13), MCP-Server unter Einstellungen > System > AI (Kap. 31), dazu Geräte hinzufügen, ZHA, Matter, Z-Wave, Energie, Assist, Fehlersuche |
+
 Ab Fassung 2026.11 folgen die Fassungen den Versionen von Home Assistant.
 
 Korrekturen zum Buch seit dem Druck: bisher keine.
